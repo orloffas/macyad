@@ -80,7 +80,7 @@ You should see your top-level folders instead of `410 - GoneError`. Then run `Ch
 
 ## What next
 
-- **The token refreshes itself.** It is valid for about a year, and rclone renews it through your app before it expires. No need to refresh it by hand.
+- **Log in again once a year.** The token is valid for about a year. rclone only asks for a new one after the old one has expired, and by then Yandex's refresh token has expired too, so the token will not renew itself. Set a reminder for about 11 months after you log in, then log in again as described below.
 - **To log in again**, use «Reconnect account» in MacYaD Settings: it copies the same script command. Plain `rclone config reconnect` will not work — it waits for a browser redirect to `127.0.0.1`, and this app type only redirects to `oauth.yandex.ru/verification_code`.
 - **Several Yandex accounts** — create a separate app under each account and run the script with `--remote` for the matching remote.
 
